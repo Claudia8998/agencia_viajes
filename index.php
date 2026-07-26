@@ -54,7 +54,7 @@ mostrarOferta();
 
 
 <p>
-    Busca destinos turísticos y registra tu intención de viaje.
+     Busca vuelos, hoteles y paquetes turísticos de forma rápida y segura para planificar tu próximo viaje.
 </p>
 
 
